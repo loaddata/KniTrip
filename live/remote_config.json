@@ -1,0 +1,10 @@
+{
+	"_comment": "Wool Road 라이브 설정. 정본은 이 파일이고, scripts/publish_live.ps1이 loaddata/wool_road로 올린다. 고치기 전에 같은 폴더의 README.md를 읽을 것.",
+	"_updated": "2026-12-04",
+	"iap_enabled": false,
+	"iap_preview": true,
+	"ads_enabled": true,
+	"interstitial_from_level": 15,
+	"interstitial_cooldown_sec": 120,
+	"interstitial_max_per_session": 3
+}
