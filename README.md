@@ -1,13 +1,13 @@
-# Wool Road — live config
+# KniTrip — live config
 
-Android 게임 **Wool Road**가 실행할 때 읽어가는 설정 파일을 서빙하는 저장소다.
+Android 게임 **KniTrip**가 실행할 때 읽어가는 설정 파일을 서빙하는 저장소다.
 게임 소스는 여기에 없다.
 
 ```
 live/remote_config.json   ← 설치된 앱이 읽는 파일
 ```
 
-https://loaddata.github.io/wool_road/live/remote_config.json
+https://loaddata.github.io/KniTrip/live/remote_config.json
 
 ## 왜 공개인가
 
