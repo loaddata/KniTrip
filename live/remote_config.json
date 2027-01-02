@@ -1,10 +1,12 @@
 {
-	"_comment": "Wool Road 라이브 설정. 정본은 이 파일이고, scripts/publish_live.ps1이 loaddata/wool_road로 올린다. 고치기 전에 같은 폴더의 README.md를 읽을 것.",
-	"_updated": "2026-12-04",
+	"_comment": "KniTrip 라이브 설정. 정본은 이 파일이고, scripts/publish_live.ps1이 loaddata/KniTrip로 올린다. 고치기 전에 같은 폴더의 README.md를 읽을 것.",
+	"_updated": "2027-01-02",
 	"iap_enabled": false,
-	"iap_preview": true,
+	"iap_preview": false,
 	"ads_enabled": true,
 	"interstitial_from_level": 15,
 	"interstitial_cooldown_sec": 120,
-	"interstitial_max_per_session": 3
+	"interstitial_max_per_session": 3,
+	"store_url": "",
+	"_balance_knobs": "경제 손잡이(2026-12-08 벤치마크 1주 #4): level_coins {normal,hard,super_hard} / streak_bonus_max_steps / energy_overflow_coin_rate / daily_track_diamonds [3개] / album_slot_diamond. 적지 않으면 코드 기본값(= 지금 숫자)을 쓴다. 난이도 재설정 뒤 실측해서 정할 것 - r04 시험안은 판코인 14, 상한 5, 넘침 2, 다이아 [1,2,2], 앨범칸 0. 2026-12-09 털실 친구: wool_band_coins [5개] / wool_band_energy [5개] / wool_band_diamonds [5개] / wool_band_unlock(1-10, 다음 묶음을 여는 마리 수). 사다리는 묶음(10장)마다 오른다. 줄이 짧거나 숫자가 아니면 그 칸만 코드 값으로 남고, unlock 은 1-10 으로 가둔다. 2026-12-12 광고 보상(AdRewards): rv_diamond_amount(클리어 광고 다이아, 0-5) / rv_diamond_daily_cap(다이아 광고 하루 상한, 공용, 0-10) / rv_clear_reward(diamond 또는 coins_double = 예전 x2) / rv_gift_reward(일일 선물 광고: tool_wild, tool_scissors, 또는 pick = 예전 상자 하나 더) / rv_gift_amount(1-3). 기본 1 / 3 / diamond / tool_wild / 1."
 }
